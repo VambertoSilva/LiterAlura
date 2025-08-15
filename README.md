@@ -4,7 +4,7 @@ Aplicação em **Spring Boot + JPA + banco relacional** que permite buscar, salv
 
 ---
 
-## 🔍 Funcionalidades
+## Funcionalidades
 
 - Buscar livro pelo título (API do Project Gutenberg + salvar no banco)
 - Listar livros registrados
@@ -16,7 +16,7 @@ Aplicação em **Spring Boot + JPA + banco relacional** que permite buscar, salv
 
 ---
 
-## ⚙️ Tecnologias
+## Tecnologias
 
 - Java 17+  
 - Spring Boot 
@@ -27,13 +27,13 @@ Aplicação em **Spring Boot + JPA + banco relacional** que permite buscar, salv
 
 ---
 
-## 🔧 Configuração
+## Configuração
 1. Clone o repositório  
 ```bash
 git clone https://github.com/cristiellesreis/projeto-literAlura.git
 cd projeto-literAlura
 ```
-## 🔧 Configure o banco de dados
+## Configure o banco de dados
 
 No arquivo `src/main/resources/application.properties`, ajuste para usar PostgreSQL:
 
@@ -44,7 +44,7 @@ spring.datasource.password=${DB_PASSWORD}
 spring.jpa.hibernate.ddl-auto=update
 
 ```
-🚀 Executando
+## Executando
 ```bash
 ./mvnw spring-boot:run
 
@@ -66,7 +66,7 @@ Escolha o número de sua opção:
 7 - Sair
 
 ```
-📂 Estrutura
+## Estrutura
 ```
 src/
  ├─ main/
@@ -79,7 +79,7 @@ src/
  │   └─ resources/          → Configurações (application.properties)
 
 ```
-## 📚 Créditos
+## Créditos
 
 Este projeto foi proposto como desafio pelo programa:
 
@@ -88,7 +88,7 @@ Este projeto foi proposto como desafio pelo programa:
 
 ---
 
-## 📄 Licença
+## Licença
 
 Projeto de uso educacional, livre para estudos e modificações.
 
